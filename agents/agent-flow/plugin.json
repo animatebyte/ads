@@ -1,0 +1,16 @@
+{
+  "name": "agent-flow",
+  "displayName": "Google Flow (Agent Flow)",
+  "version": "0.3.0",
+  "description": "Cross-agent skill & plugin bundle to operate Google Flow (flow.google.com) from Antigravity, Claude Code, Codex, and other browser-capable coding agents: plan storyboards, manage Characters and Ingredients, generate Omni/Veo shots, assemble Scenes, run or build Flow Tools, and keep skills synced with live Flow updates.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Plan a 4-shot sci-fi short film storyboard for Google Flow with consistent Characters and Ingredients",
+    "Batch generate all shots from storyboard.md in Google Flow in full-auto mode and assemble them into a Scene",
+    "Audit the live Google Flow web UI with flow-sync to add new features and prune deprecated models"
+  ],
+  "author": {
+    "name": "WeZZard"
+  },
+  "homepage": "https://flow.google.com"
+}

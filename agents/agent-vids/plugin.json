@@ -1,0 +1,16 @@
+{
+  "name": "agent-vids",
+  "displayName": "Google Vids (Agent Vids)",
+  "version": "0.2.0",
+  "description": "Cross-agent skill & plugin bundle to operate Google Vids (vids.google.com) from Antigravity, Claude Code, Codex, and other browser-capable coding agents: plan ad and film storyboards, create projects with Help me create or Templates, add Veo AI clips, AI Avatars, and local uploads, generate AI Voiceovers and Lyria music, edit the multi-layer timeline, export MP4s, and sync skills with live Google Vids updates.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Plan a 30-second hybrid emotional-to-purchase video ad storyboard for Google Vids",
+    "Open vids.google.com, create a new project from storyboard.md with AI voiceover and Veo clips, and export an MP4",
+    "Audit the live Google Vids web UI with vids-sync to update skills for newly launched features"
+  ],
+  "author": {
+    "name": "video-studio"
+  },
+  "homepage": "https://vids.google.com"
+}
